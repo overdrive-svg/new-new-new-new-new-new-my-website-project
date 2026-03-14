@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Introduction Website | Student Project</title>
+    <link rel="icon" href="https://export-download.canva.com/IviTE/DAG_DoIviTE/2/0/0001-5552303986005612790.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH5AO7UJ26%2F20260121%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260121T002349Z&X-Amz-Expires=57755&X-Amz-Signature=b7a0ad1d23d2bf2bff74448e719ee2c62bbfee833a7d1def2504a67e13745efa&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%2A%3DUTF-8%27%27Untitled%2520design.jpg&response-expires=Wed%2C%2021%20Jan%202026%2016%3A26%3A24%20GMT">
+    <link rel="stylesheet" href="css/stylesheet.css">
+</head>
+<body onload="addTabFocus()">
+    <a href="#main-content" class="skip-link">Skip to Main Content</a>
+    
+    <header>
+        <h1>Top 10 Movies</h1>
+    </header>
+
+    <nav>
+        <img src="https://export-download.canva.com/IviTE/DAG_DoIviTE/2/0/0001-5552303986005612790.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH5AO7UJ26%2F20260121%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260121T002349Z&X-Amz-Expires=57755&X-Amz-Signature=b7a0ad1d23d2bf2bff74448e719ee2c62bbfee833a7d1def2504a67e13745efa&X-Amz-SignedHeaders=host&response-content-disposition=attachment%3B%20filename%2A%3DUTF-8%27%27Untitled%2520design.jpg&response-expires=Wed%2C%2021%20Jan%202026%2016%3A26%3A24%20GMT" alt="Website Logo" onmouseover="update(this)" onmouseout="undo()" onfocus="update(this)" onblur="undo()">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="page1.html">Movies 1 - 5</a></li>
+            <li><a href="page2.html">Movies 6 - 10</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content">
+    <div id="image">
+            Di chuột qua một hình ảnh bên dưới để hiển thị ở đây.
+    </div>
+    <p>
+        This website presents a list of top 10 movies.
+        The content is divided into two pages for better organization.
+    </p>
+    <img src="data:image/png;base64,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" alt="Movie collage poster" onmouseover="update(this)" onmouseout="undo()" onfocus="update(this)" onblur="undo()">
+    </main>
+
+    <footer>
+        <p>© 2026 Movie Website</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
